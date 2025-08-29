@@ -1,0 +1,11 @@
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\bin\Debug\calculadora1.exe.config
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\bin\Debug\calculadora1.exe
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\bin\Debug\calculadora1.pdb
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\obj\Debug\calculadora1.csproj.AssemblyReference.cache
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\obj\Debug\calculadora1.Form1.resources
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\obj\Debug\calculadora1.Properties.Resources.resources
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\obj\Debug\calculadora1.csproj.GenerateResource.cache
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\obj\Debug\calculadora1.csproj.CoreCompileInputs.cache
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\obj\Debug\calculadora1.exe
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\obj\Debug\calculadora1.pdb
+C:\Users\LEGION\source\repos\calculadora1\calculadora1\obj\Debug\calculadora1.exe.config
